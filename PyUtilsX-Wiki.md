@@ -10,7 +10,6 @@ PyUtilsX is a lightweight hub for bringing multiple Python utilities together in
 
 - 🏠 **Home** — You are here!
 - 🚀 **Getting Started** — Installation and first steps
-- 🔐 **FileX** — File integrity and hash checking
 - 🧩 **Adding Tools** — How PyUtilsX discovers and launches tools
 - 🛠️ **Development** — Build and development instructions
 - 📋 **Roadmap** — Planned features and future ideas
@@ -26,15 +25,9 @@ PyUtilsX is a lightweight hub for bringing multiple Python utilities together in
 
 🔐 **FileX**
 
-A file integrity and hash checking utility supporting:
+🔎 **SuperPySearch**
 
-- SHA-256
-- SHA-1
-- SHA-512
-- MD5
-- Hash comparison
-- File information
-- Verification reports
+🌐 **Cipher++**
 
 ## 🎯 Project Goal
 
